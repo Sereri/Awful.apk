@@ -6,6 +6,23 @@
 
 <main>
     <section>
+        <h2>3.14.0</h2>
+        <ul>
+            <li>Lots of under-the-hood changes and fixes to drag the app into the 2020s, including porting the remainder of the app from Java to Kotlin. The ideal case is that you don't notice anything about that but we'll see</li>
+            <li>This also means we had to replace the libraries used for forum index, pull-to-refresh and BBcode menus. If you notice anything wrong or weird, please mention it in one of the threads.</li>
+            <li>Added basic moderator tools. No longer do you have to switch to a browser to hand out a sixer. This <i>obviously</i> only works if you have some sort of mod powers.</li>
+            <li>Fixed an issue where the menus would take a second to update when switching between index/forum/thread. No longer do you have to wait for a second, it adds up over time!</li>
+            <li>You can now also edit attachments in the app. It looked like you could a couple of versions ago but through the power of Astral, you now actually can.</li>
+            <li>Oh, also you can now upload webp files. You don't have to, but you can.</li>
+            <li>Extended the dynamic forum colors to apply to the forum and navigation. If it's too much, there always was a theme setting to disable it.</li>
+            <li>Added new dynamic theme that checks the device theme to apply either the Default or Dark theme.</li>
+            <li>Fixed the layout issue on devices where there was too much spacing. Hopefully all of them at least.</li>
+            <li>We now properly dispose of the webviews when they're no longer used. This <i>might</i> help with the background usage issues, it definitely shouldn't hurt</li>
+            <li>Fixed app not recognizing the maintenance page. Bring on some more PHP updates, Jeffrey.</li>
+            <li>The login screen should now work correctly with password managers. Obviously everyone just knows their forum password by heart and this was not needed.</li>
+        </ul>
+    </section>
+    <section>
         <h2>3.13.4</h2>
         <ul>
             <li>Fixed bug where e.g. long pressing links would freeze the thread view.</li>
